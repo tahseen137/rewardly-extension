@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewardly</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Rewardly</h1>
+      <p class="tagline">Your best card, every checkout</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="cards">My Cards</button>
+      <button class="tab-btn" data-tab="savings">Savings</button>
+      <button class="tab-btn" data-tab="sage">Sage</button>
+    </div>
+
+    <div id="cards-tab" class="tab-content active">
+      <div id="affiliate-banner" class="affiliate-banner hidden">
+        <!-- Affiliate recommendation will be rendered here -->
+      </div>
+
+      <div id="empty-state" class="empty-state">
+        <p>No cards added yet</p>
+        <button id="add-first-card" class="btn-primary">Add Your Cards</button>
+      </div>
+
+      <div id="card-list" class="card-list hidden">
+        <!-- User's selected cards will be rendered here -->
+      </div>
+    </div>
+
+    <div id="savings-tab" class="tab-content hidden">
+      <div id="savings-content">
+        <!-- Savings dashboard will be rendered here -->
+      </div>
+    </div>
+
+    <div id="sage-tab" class="tab-content hidden">
+      <div class="sage-layout">
+        <div id="sage-messages" class="sage-messages">
+          <!-- Sage chat will be rendered here -->
+        </div>
+        <form id="sage-form" class="sage-composer">
+          <input type="text" id="sage-input" placeholder="Ask Sage anything..." autocomplete="off" />
+          <button type="submit" id="sage-send" class="sage-send">Ask</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="card-picker" class="card-picker hidden">
+      <div class="picker-header">
+        <h2>Add a Card</h2>
+        <button id="close-picker" class="btn-close">×</button>
+      </div>
+      <input type="text" id="card-search" placeholder="Search cards..." />
+      <div id="available-cards" class="available-cards">
+        <!-- All cards from database rendered here -->
+      </div>
+    </div>
+
+    <footer>
+      <button id="add-card-btn" class="btn-secondary hidden">+ Add Card</button>
+      <div id="version" class="version"></div>
+    </footer>
+  </div>
+
+  <script src="../lib/supabase.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

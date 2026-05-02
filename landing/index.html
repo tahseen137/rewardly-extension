@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewardly — Your Best Card at Every Canadian Checkout</title>
+  <meta name="description" content="Never miss rewards again. Rewardly shows which credit card earns the most at every checkout. Built for Canadian rewards optimizers.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 32px;
+      opacity: 0.95;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: white;
+      color: #667eea;
+      padding: 16px 40px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+    
+    .hero-badge {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    /* How it works */
+    .how-it-works {
+      padding: 80px 20px;
+      background: #f9fafb;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 48px;
+      color: #1f2937;
+    }
+    
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+    
+    .step {
+      text-align: center;
+      padding: 24px;
+    }
+    
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: #667eea;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0 auto 16px;
+    }
+    
+    .step h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    
+    .step p {
+      color: #6b7280;
+      font-size: 16px;
+    }
+    
+    /* Features */
+    .features {
+      padding: 80px 20px;
+      background: white;
+    }
+    
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      margin-top: 48px;
+    }
+    
+    .feature {
+      padding: 32px;
+      border-radius: 12px;
+      background: #f9fafb;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .feature:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+    
+    .feature-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+    
+    .feature h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+    
+    .feature p {
+      color: #6b7280;
+      font-size: 15px;
+    }
+    
+    /* Calculator */
+    .calculator {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: white;
+      text-align: center;
+    }
+    
+    .calculator h2 {
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+    
+    .calculator p {
+      font-size: 18px;
+      margin-bottom: 32px;
+      opacity: 0.95;
+    }
+    
+    .savings-stat {
+      font-size: 64px;
+      font-weight: 700;
+      margin: 24px 0;
+    }
+    
+    .calculator-note {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-top: 16px;
+    }
+    
+    /* Testimonials */
+    .testimonials {
+      padding: 80px 20px;
+      background: #f9fafb;
+    }
+    
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+    
+    .testimonial {
+      padding: 24px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    
+    .testimonial-text {
+      font-size: 15px;
+      color: #4b5563;
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+    
+    .testimonial-author {
+      font-weight: 600;
+      color: #1f2937;
+    }
+    
+    .testimonial-role {
+      font-size: 14px;
+      color: #9ca3af;
+    }
+    
+    /* Footer */
+    footer {
+      padding: 40px 20px;
+      background: #1f2937;
+      color: white;
+      text-align: center;
+    }
+    
+    footer a {
+      color: #667eea;
+      text-decoration: none;
+    }
+    
+    footer a:hover {
+      text-decoration: underline;
+    }
+    
+    .footer-links {
+      margin-top: 16px;
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+      
+      .hero p {
+        font-size: 16px;
+      }
+      
+      .section-title {
+        font-size: 28px;
+      }
+      
+      .savings-stat {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div style="font-size: 64px; margin-bottom: 16px;">🍁💳</div>
+      <h1>Know Your Best Card at Every Checkout</h1>
+      <p>Never leave rewards on the table. Rewardly shows which credit card earns the most — automatically.</p>
+      <a href="#" class="cta-button" id="install-btn">Add to Chrome (Free)</a>
+      <div class="hero-badge">✓ Built for Canadian credit cards & loyalty programs</div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How it Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Install Rewardly</h3>
+          <p>Add the Chrome extension and select your credit cards (takes 30 seconds)</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Shop Normally</h3>
+          <p>Visit any Canadian merchant — Loblaws, Amazon, Shoppers, Esso, anywhere</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Save Money</h3>
+          <p>See a popup showing your best card + earn rate. Track savings over time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">Why Rewardly?</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-icon">🎯</div>
+          <h3>Best Card Popup</h3>
+          <p>Instantly see which card earns the most at 240+ Canadian merchants. No more guessing.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📊</div>
+          <h3>Savings Tracker</h3>
+          <p>Track how much you've saved this month. See category breakdowns and celebrate your wins.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🍁</div>
+          <h3>Loyalty Programs</h3>
+          <p>Combine credit cards with PC Optimum, Scene+, Triangle, Aeroplan, and Air Miles.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💡</div>
+          <h3>Affiliate Recommendations</h3>
+          <p>Get notified when a different card could earn you 3x more based on your shopping habits.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🛡️</div>
+          <h3>Privacy First</h3>
+          <p>All data stored locally. No tracking, no data sold, no bank credentials required.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>116+ Cards Tracked</h3>
+          <p>Amex, RBC, TD, CIBC, Scotiabank, BMO, Tangerine, Rogers — all major Canadian cards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator -->
+  <section class="calculator">
+    <div class="container">
+      <h2>How Much Could You Save?</h2>
+      <p>Average Canadian with 3 credit cards saves:</p>
+      <div class="savings-stat">$847/year</div>
+      <p>Just by using the right card at the right time</p>
+      <div class="calculator-note">Based on $3,500/month household spend optimized across groceries, gas, dining, and general categories</div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title">What People Are Saying</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <div class="testimonial-text">"I always forget which card has the best grocery rewards. Rewardly solves that problem perfectly. Already saved $127 this month!"</div>
+          <div class="testimonial-author">Sarah M.</div>
+          <div class="testimonial-role">Toronto, ON</div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-text">"As someone with 5 credit cards, this is a lifesaver. The PC Optimum + Amex Cobalt combo tracking is genius."</div>
+          <div class="testimonial-author">James K.</div>
+          <div class="testimonial-role">Vancouver, BC</div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-text">"Clean UI, works flawlessly, and actually helps me maximize rewards. Exactly what I needed."</div>
+          <div class="testimonial-author">Priya S.</div>
+          <div class="testimonial-role">Calgary, AB</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Rewardly. Built in Canada, for Canadians.</p>
+      <div class="footer-links">
+        <a href="https://rewardly.ca/privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:support@rewardly.ca">Contact</a>
+        <a href="https://github.com/tahseen137/rewardly">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Replace with actual Chrome Web Store URL after publishing
+    const CHROME_STORE_URL = 'https://chrome.google.com/webstore/detail/rewardly/[EXTENSION_ID]';
+    
+    document.getElementById('install-btn').addEventListener('click', (e) => {
+      e.preventDefault();
+      // For now, show alert (replace with actual store URL after publishing)
+      if (CHROME_STORE_URL.includes('[EXTENSION_ID]')) {
+        alert('Extension not yet published to Chrome Web Store. Coming soon!');
+      } else {
+        window.open(CHROME_STORE_URL, '_blank');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewardly Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>💳 Rewardly Settings</h1>
+      <p>Customize your card recommendation experience</p>
+    </header>
+
+    <main>
+      <section class="settings-section">
+        <h2>General Settings</h2>
+        
+        <div class="setting-item">
+          <label class="toggle">
+            <input type="checkbox" id="enabled" checked>
+            <span class="toggle-slider"></span>
+            <span class="toggle-label">Enable recommendations</span>
+          </label>
+          <p class="setting-desc">Show card recommendations on merchant pages</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle">
+            <input type="checkbox" id="checkoutOnly">
+            <span class="toggle-slider"></span>
+            <span class="toggle-label">Show only on checkout pages</span>
+          </label>
+          <p class="setting-desc">Only display popup when you're about to make a purchase</p>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2>Your Cards</h2>
+        <p class="section-desc">Manage the credit cards you want recommendations for</p>
+        
+        <div id="user-cards-list" class="cards-list">
+          <!-- Populated by JS -->
+        </div>
+        
+        <button id="manage-cards-btn" class="btn btn-primary">Manage Cards</button>
+      </section>
+
+      <section class="settings-section">
+        <h2>Blacklisted Sites</h2>
+        <p class="section-desc">Sites where Rewardly won't show recommendations</p>
+        
+        <div id="blacklist" class="blacklist-list">
+          <p class="empty-state" id="blacklist-empty">No sites blacklisted</p>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2>About</h2>
+        <div class="about-links">
+          <a href="https://rewardly.ca" target="_blank" class="link">Visit rewardly.ca</a>
+          <a href="https://rewardly.ca/privacy" target="_blank" class="link">Privacy Policy</a>
+          <a href="https://github.com/yourusername/rewardly" target="_blank" class="link">GitHub</a>
+        </div>
+        <p class="version">Version 0.1.0</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="save-status" id="save-status"></div>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

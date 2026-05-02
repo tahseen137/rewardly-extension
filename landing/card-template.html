@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{CARD_NAME}} — Recommended by Rewardly</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background: #f9fafb;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #10b981;
+      margin-bottom: 8px;
+    }
+    
+    .tagline {
+      color: #6b7280;
+      font-size: 14px;
+    }
+    
+    .card-hero {
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      margin-bottom: 32px;
+    }
+    
+    .card-name {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    
+    .card-issuer {
+      color: #6b7280;
+      font-size: 18px;
+      margin-bottom: 24px;
+    }
+    
+    .card-badge {
+      display: inline-block;
+      background: #d1fae5;
+      color: #065f46;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    
+    .why-recommended {
+      background: #eff6ff;
+      border-left: 4px solid #3b82f6;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 32px;
+    }
+    
+    .why-recommended h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #1e40af;
+    }
+    
+    .why-recommended p {
+      color: #1f2937;
+    }
+    
+    .earn-rates {
+      margin-bottom: 32px;
+    }
+    
+    .earn-rates h3 {
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+    
+    .rate-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    
+    .rate-category {
+      color: #374151;
+    }
+    
+    .rate-value {
+      font-weight: 700;
+      color: #10b981;
+      font-size: 18px;
+    }
+    
+    .fee-info {
+      background: #fef3c7;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 32px;
+    }
+    
+    .fee-info strong {
+      color: #92400e;
+    }
+    
+    .comparison {
+      margin-bottom: 32px;
+    }
+    
+    .comparison h3 {
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+    
+    .comparison-table {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    
+    .comparison-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      padding: 12px 16px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    
+    .comparison-row:first-child {
+      background: #f3f4f6;
+      font-weight: 600;
+    }
+    
+    .comparison-row:last-child {
+      border-bottom: none;
+    }
+    
+    .cta-section {
+      text-align: center;
+      padding: 40px 0;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: #10b981;
+      color: white;
+      text-decoration: none;
+      padding: 16px 48px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    
+    .cta-button:hover {
+      background: #059669;
+    }
+    
+    .disclaimer {
+      text-align: center;
+      color: #9ca3af;
+      font-size: 12px;
+      margin-top: 40px;
+      line-height: 1.8;
+    }
+    
+    .benefits-list {
+      list-style: none;
+      margin: 20px 0;
+    }
+    
+    .benefits-list li {
+      padding: 8px 0;
+      padding-left: 28px;
+      position: relative;
+    }
+    
+    .benefits-list li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #10b981;
+      font-weight: 700;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">🎯 Rewardly</div>
+      <div class="tagline">Your best card, every checkout</div>
+    </div>
+
+    <div class="card-hero">
+      <div class="card-badge">⭐ Recommended for You</div>
+      <h1 class="card-name">{{CARD_NAME}}</h1>
+      <div class="card-issuer">{{ISSUER}}</div>
+      
+      <div class="why-recommended">
+        <h2>💡 Why we recommend this card</h2>
+        <p>{{WHY_RECOMMENDED}}</p>
+      </div>
+      
+      <div class="earn-rates">
+        <h3>Earn Rates</h3>
+        <!-- Example rates - replace with actual card data -->
+        <div class="rate-row">
+          <span class="rate-category">🛒 Groceries</span>
+          <span class="rate-value">{{GROCERIES_RATE}}% back</span>
+        </div>
+        <div class="rate-row">
+          <span class="rate-category">⛽ Gas</span>
+          <span class="rate-value">{{GAS_RATE}}% back</span>
+        </div>
+        <div class="rate-row">
+          <span class="rate-category">🍽️ Dining</span>
+          <span class="rate-value">{{DINING_RATE}}% back</span>
+        </div>
+        <div class="rate-row">
+          <span class="rate-category">✈️ Travel</span>
+          <span class="rate-value">{{TRAVEL_RATE}}% back</span>
+        </div>
+        <div class="rate-row">
+          <span class="rate-category">🛍️ Everything Else</span>
+          <span class="rate-value">{{GENERAL_RATE}}% back</span>
+        </div>
+      </div>
+      
+      <div class="fee-info">
+        <strong>Annual Fee:</strong> {{ANNUAL_FEE}}
+      </div>
+      
+      <ul class="benefits-list">
+        <li>{{BENEFIT_1}}</li>
+        <li>{{BENEFIT_2}}</li>
+        <li>{{BENEFIT_3}}</li>
+      </ul>
+    </div>
+
+    <div class="comparison">
+      <h3>Compare with Your Current Card</h3>
+      <div class="comparison-table">
+        <div class="comparison-row">
+          <div>Feature</div>
+          <div>{{CURRENT_CARD_NAME}}</div>
+          <div>{{CARD_NAME}}</div>
+        </div>
+        <div class="comparison-row">
+          <div>{{CATEGORY_NAME}}</div>
+          <div>{{CURRENT_RATE}}%</div>
+          <div><strong>{{RECOMMENDED_RATE}}%</strong></div>
+        </div>
+        <div class="comparison-row">
+          <div>Monthly Savings*</div>
+          <div>—</div>
+          <div><strong>+${{MONTHLY_SAVINGS}}</strong></div>
+        </div>
+        <div class="comparison-row">
+          <div>Annual Fee</div>
+          <div>{{CURRENT_FEE}}</div>
+          <div>{{RECOMMENDED_FEE}}</div>
+        </div>
+      </div>
+      <p style="font-size: 12px; color: #6b7280; margin-top: 8px;">
+        * Estimated based on your spending pattern with Rewardly
+      </p>
+    </div>
+
+    <div class="cta-section">
+      <a href="{{AFFILIATE_LINK}}" class="cta-button">Apply Now →</a>
+      <p style="color: #6b7280; margin-top: 16px; font-size: 14px;">
+        Takes 5 minutes • Instant decision • No impact to credit score
+      </p>
+    </div>
+
+    <div class="disclaimer">
+      Affiliate disclosure: Rewardly may earn a commission if you apply through this link,
+      at no extra cost to you.<br>
+      Credit card rewards are subject to terms and conditions. Please review full details before applying.<br>
+      Estimated savings are based on your shopping history tracked by Rewardly and assume typical spending patterns.<br>
+      © 2026 Rewardly. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>

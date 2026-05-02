@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Rewardly</title>
+  <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+  <div class="onboarding-container">
+    <!-- Progress bar -->
+    <div class="progress-bar">
+      <div class="progress-step active" data-step="1">
+        <div class="step-number">1</div>
+        <div class="step-label">Welcome</div>
+      </div>
+      <div class="progress-line"></div>
+      <div class="progress-step" data-step="2">
+        <div class="step-number">2</div>
+        <div class="step-label">Cards</div>
+      </div>
+      <div class="progress-line"></div>
+      <div class="progress-step" data-step="3">
+        <div class="step-number">3</div>
+        <div class="step-label">Loyalty</div>
+      </div>
+    </div>
+
+    <!-- Step 1: Welcome -->
+    <div class="step-content active" id="step-1">
+      <div class="hero">
+        <div class="maple-leaf">🍁</div>
+        <h1>Welcome to Rewardly</h1>
+        <p class="tagline">Your best credit card at every Canadian checkout</p>
+      </div>
+      
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">💳</div>
+          <h3>Smart Recommendations</h3>
+          <p>See which card earns the most at every merchant — automatically</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📊</div>
+          <h3>Track Savings</h3>
+          <p>Watch your rewards pile up and see where you save the most</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎯</div>
+          <h3>Loyalty Programs</h3>
+          <p>Combine credit card rewards with PC Optimum, Scene+, and more</p>
+        </div>
+      </div>
+      
+      <button class="btn-primary" id="btn-step-1">Get Started →</button>
+    </div>
+
+    <!-- Step 2: Select Cards -->
+    <div class="step-content" id="step-2">
+      <h2>Select Your Credit Cards</h2>
+      <p class="step-desc">Choose the cards you use (you can change this later)</p>
+      
+      <input type="text" id="card-search" class="search-input" placeholder="Search cards..." />
+      
+      <div id="card-selection" class="card-grid">
+        <!-- Cards will be rendered here by JS -->
+      </div>
+      
+      <div class="selected-count" id="selected-count">
+        0 cards selected
+      </div>
+      
+      <div class="button-group">
+        <button class="btn-secondary" id="btn-back-2">← Back</button>
+        <button class="btn-primary" id="btn-step-2">Continue →</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Select Loyalty Programs -->
+    <div class="step-content" id="step-3">
+      <h2>Select Your Loyalty Programs</h2>
+      <p class="step-desc">Optional: Add your loyalty programs to see combined earnings</p>
+      
+      <div id="loyalty-selection" class="loyalty-grid">
+        <!-- Loyalty programs rendered here -->
+      </div>
+      
+      <div class="selected-count" id="loyalty-selected-count">
+        0 programs selected
+      </div>
+      
+      <div class="button-group">
+        <button class="btn-secondary" id="btn-back-3">← Back</button>
+        <button class="btn-primary" id="btn-finish">Finish Setup →</button>
+      </div>
+      
+      <button class="btn-skip" id="btn-skip">Skip for now</button>
+    </div>
+
+    <!-- Completion -->
+    <div class="step-content" id="step-complete">
+      <div class="completion-hero">
+        <div class="check-icon">✓</div>
+        <h1>You're all set!</h1>
+        <p>Rewardly will now show you the best card to use at every checkout</p>
+      </div>
+      
+      <div class="next-steps">
+        <h3>What happens next?</h3>
+        <ul>
+          <li>Visit any Canadian merchant website</li>
+          <li>See a popup showing your best card</li>
+          <li>Track your savings over time</li>
+          <li>Get smart recommendations when you could earn more</li>
+        </ul>
+      </div>
+      
+      <button class="btn-primary" id="btn-close">Start Shopping →</button>
+    </div>
+  </div>
+
+  <script src="../lib/supabase.js"></script>
+  <script src="onboarding.js"></script>
+</body>
+</html>
