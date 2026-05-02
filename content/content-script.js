@@ -810,9 +810,17 @@ async function showRecommendation() {
     url: window.location.href
   });
   
-  // Update extension badge
+  // Update extension badge on all recognized merchant pages
   updateBadge(bestCard, currentMerchant);
-  
+
+  // Floating popup only appears on checkout/payment pages to avoid interrupting browsing.
+  // Checkout is detected via URL patterns (/checkout, /cart, /payment, etc.) or
+  // credit card form elements (input[autocomplete*="cc"], Stripe/PayPal iframes).
+  if (!checkoutContext.isCheckout) {
+    console.log('[Rewardly] Not a checkout page — badge shown, popup suppressed');
+    return;
+  }
+
   // Create and show popup
   try {
     createRecommendationPopup(currentMerchant, bestCard, rankedCards, checkoutContext);
