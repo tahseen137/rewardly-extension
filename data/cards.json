@@ -8,21 +8,53 @@
       "issuer": "American Express",
       "annualFee": 155.88,
       "categories": {
-        "groceries": { "multiplier": 5, "pointValue": 0.02, "effectiveCashback": 0.10 },
-        "dining": { "multiplier": 5, "pointValue": 0.02, "effectiveCashback": 0.10 },
-        "streaming": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "transit": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "gas": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "travel": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "groceries": {
+          "multiplier": 5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.1
+        },
+        "dining": {
+          "multiplier": 5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.1
+        },
+        "streaming": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "transit": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "gas": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "travel": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "MR points",
       "signupBonus": "Up to 15,000 MR points",
       "signupSpendRequired": 9000,
       "signupTimeframe": "first 12 months (750/month)",
       "network": "Amex",
-      "features": ["mobile device insurance", "extended warranty", "purchase protection"],
-      "affiliateUrl": ""
+      "features": [
+        "mobile device insurance",
+        "extended warranty",
+        "purchase protection"
+      ],
+      "affiliateUrl": "https://www.americanexpress.com/en-ca/credit-cards/cobalt-card/"
     },
     {
       "id": "tangerine-world",
@@ -30,21 +62,52 @@
       "issuer": "Tangerine",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "dining": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "drugstore": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "recurring": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "entertainment": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "dining": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "drugstore": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "entertainment": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "Up to 15% cashback for 3 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["no foreign transaction fee", "no annual fee"],
-      "affiliateUrl": ""
+      "features": [
+        "no foreign transaction fee",
+        "no annual fee"
+      ],
+      "affiliateUrl": "https://www.tangerine.ca/en/products/spending/creditcard/world-mastercard/"
     },
     {
       "id": "simplii-visa",
@@ -52,19 +115,42 @@
       "issuer": "Simplii",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "gas": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "drugstore": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "recurring": { "multiplier": 1, "pointValue": 0.015, "effectiveCashback": 0.015 },
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "drugstore": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.015,
+          "effectiveCashback": 0.015
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "10% cashback for 4 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 4 months",
       "network": "Visa",
-      "features": ["no annual fee", "no foreign transaction fee"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "no foreign transaction fee"
+      ],
+      "affiliateUrl": "https://www.simplii.com/en/credit-cards/simplii-financial-cash-back-visa.html"
     },
     {
       "id": "mbna-rewards-world-elite",
@@ -72,19 +158,43 @@
       "issuer": "MBNA",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 5, "pointValue": 0.00833, "effectiveCashback": 0.0416 },
-        "dining": { "multiplier": 5, "pointValue": 0.00833, "effectiveCashback": 0.0416 },
-        "streaming": { "multiplier": 5, "pointValue": 0.00833, "effectiveCashback": 0.0416 },
-        "recurring": { "multiplier": 5, "pointValue": 0.00833, "effectiveCashback": 0.0416 },
-        "general": { "multiplier": 1, "pointValue": 0.00833, "effectiveCashback": 0.00833 }
+        "groceries": {
+          "multiplier": 5,
+          "pointValue": 0.00833,
+          "effectiveCashback": 0.0416
+        },
+        "dining": {
+          "multiplier": 5,
+          "pointValue": 0.00833,
+          "effectiveCashback": 0.0416
+        },
+        "streaming": {
+          "multiplier": 5,
+          "pointValue": 0.00833,
+          "effectiveCashback": 0.0416
+        },
+        "recurring": {
+          "multiplier": 5,
+          "pointValue": 0.00833,
+          "effectiveCashback": 0.0416
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.00833,
+          "effectiveCashback": 0.00833
+        }
       },
       "rewardsType": "MBNA Rewards Points",
       "signupBonus": "Up to 30,000 points",
       "signupSpendRequired": 2000,
       "signupTimeframe": "first 90 days",
       "network": "Mastercard",
-      "features": ["birthday bonus (10% of annual points)", "mobile device insurance", "price protection"],
-      "affiliateUrl": ""
+      "features": [
+        "birthday bonus (10% of annual points)",
+        "mobile device insurance",
+        "price protection"
+      ],
+      "affiliateUrl": "https://www.mbna.ca/en/credit-cards/mbna-rewards-world-elite-mastercard.html"
     },
     {
       "id": "national-bank-world-elite",
@@ -92,20 +202,48 @@
       "issuer": "National Bank",
       "annualFee": 150,
       "categories": {
-        "groceries": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "dining": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "gas": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "recurring": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "travel": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "dining": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "gas": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "recurring": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "travel": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "NBC Rewards Points",
       "signupBonus": "Up to 50,000 points",
       "signupSpendRequired": 20000,
       "signupTimeframe": "first 12 months",
       "network": "Mastercard",
-      "features": ["$150 annual travel credit", "lounge access (Montreal)", "travel insurance (60 days)"],
-      "affiliateUrl": ""
+      "features": [
+        "$150 annual travel credit",
+        "lounge access (Montreal)",
+        "travel insurance (60 days)"
+      ],
+      "affiliateUrl": "https://www.nbc.ca/en/personal/credit-cards/world-elite-mastercard.html"
     },
     {
       "id": "brim-world-elite",
@@ -113,19 +251,43 @@
       "issuer": "Brim Financial",
       "annualFee": 89,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "gas": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "dining": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "travel": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "dining": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "travel": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Brim Rewards (cashback)",
       "signupBonus": "Up to $500 in marketplace bonuses",
       "signupSpendRequired": 0,
       "signupTimeframe": "first year",
       "network": "Mastercard",
-      "features": ["1.5% foreign transaction fee (low)", "instant redemption", "10,000+ partner offers"],
-      "affiliateUrl": ""
+      "features": [
+        "1.5% foreign transaction fee (low)",
+        "instant redemption",
+        "10,000+ partner offers"
+      ],
+      "affiliateUrl": "https://www.brimfinancial.com/cards"
     },
     {
       "id": "neo-world-elite",
@@ -133,18 +295,38 @@
       "issuer": "Neo Financial",
       "annualFee": 125,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.05, "effectiveCashback": 0.05 },
-        "gas": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "recurring": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.05,
+          "effectiveCashback": 0.05
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "$25 cashback",
       "signupSpendRequired": 0,
       "signupTimeframe": "on approval",
       "network": "Mastercard",
-      "features": ["10,000+ partner network", "instant redemption", "no forex fees"],
-      "affiliateUrl": ""
+      "features": [
+        "10,000+ partner network",
+        "instant redemption",
+        "no forex fees"
+      ],
+      "affiliateUrl": "https://www.neo.ca/credit-card"
     },
     {
       "id": "rogers-red-world-elite",
@@ -152,19 +334,43 @@
       "issuer": "Rogers Bank",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "dining": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "travel": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "dining": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "travel": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "None",
       "signupSpendRequired": 0,
       "signupTimeframe": "N/A",
       "network": "Mastercard",
-      "features": ["no annual fee", "3% USD cashback", "1.5x Rogers redemption bonus"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "3% USD cashback",
+        "1.5x Rogers redemption bonus"
+      ],
+      "affiliateUrl": "https://www.rogersbank.com/en/credit_cards/rogers_red_world_elite_mastercard"
     },
     {
       "id": "rbc-avion-infinite",
@@ -172,18 +378,38 @@
       "issuer": "RBC",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "travel": { "multiplier": 1.25, "pointValue": 0.02, "effectiveCashback": 0.025 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "travel": {
+          "multiplier": 1.25,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.025
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "RBC Avion Points",
       "signupBonus": "Up to 35,000 points",
       "signupSpendRequired": 5000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["mobile device insurance", "travel insurance", "lounge access (4 passes)"],
-      "affiliateUrl": ""
+      "features": [
+        "mobile device insurance",
+        "travel insurance",
+        "lounge access (4 passes)"
+      ],
+      "affiliateUrl": "https://www.rbcroyalbank.com/en-ca/credit-cards/avion-visa-infinite/"
     },
     {
       "id": "rbc-ion-plus",
@@ -191,18 +417,38 @@
       "issuer": "RBC",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "gas": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "transit": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "transit": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "RBC Avion Points",
       "signupBonus": "Up to 21,000 points",
       "signupSpendRequired": 3000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["no annual fee", "instant redemption", "flexible rewards"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "instant redemption",
+        "flexible rewards"
+      ],
+      "affiliateUrl": "https://www.rbcroyalbank.com/en-ca/credit-cards/ion-plus/"
     },
     {
       "id": "td-aeroplan-infinite",
@@ -210,18 +456,38 @@
       "issuer": "TD",
       "annualFee": 139,
       "categories": {
-        "groceries": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "travel": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "groceries": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "travel": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "Aeroplan Points",
       "signupBonus": "Up to 45,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "free first checked bag", "Nexus rebate ($100)"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "free first checked bag",
+        "Nexus rebate ($100)"
+      ],
+      "affiliateUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/td-aeroplan-visa-infinite-card/"
     },
     {
       "id": "td-cash-back-infinite",
@@ -229,18 +495,38 @@
       "issuer": "TD",
       "annualFee": 139,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "recurring": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "Up to $200 cashback",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "mobile device insurance", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "mobile device insurance",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/cash-back/td-cash-back-visa-infinite/"
     },
     {
       "id": "scotiabank-gold-amex",
@@ -248,21 +534,53 @@
       "issuer": "Scotiabank",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "dining": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "entertainment": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "gas": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "transit": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "streaming": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "dining": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "entertainment": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "gas": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "transit": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "streaming": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Scene+ Points",
       "signupBonus": "Up to 60,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Amex",
-      "features": ["first year annual fee waived", "no foreign transaction fee", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "no foreign transaction fee",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express-cards/scotiabank-gold-american-express-card.html"
     },
     {
       "id": "scotiabank-momentum-infinite",
@@ -270,19 +588,43 @@
       "issuer": "Scotiabank",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "gas": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "drugstore": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "recurring": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "drugstore": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "10% cashback for 3 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "mobile device insurance", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "mobile device insurance",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa-cards/scotiabank-momentum-visa-infinite-card.html"
     },
     {
       "id": "cibc-dividend-infinite",
@@ -290,18 +632,38 @@
       "issuer": "CIBC",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "gas": { "multiplier": 1, "pointValue": 0.04, "effectiveCashback": 0.04 },
-        "recurring": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.04,
+          "effectiveCashback": 0.04
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "Up to $400 cashback",
       "signupSpendRequired": 3000,
       "signupTimeframe": "first 4 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "mobile device insurance", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "mobile device insurance",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.cibc.com/en/personal-banking/credit-cards/cash-back-credit-cards/dividend-visa-infinite.html"
     },
     {
       "id": "cibc-aventura-infinite",
@@ -309,19 +671,44 @@
       "issuer": "CIBC",
       "annualFee": 139,
       "categories": {
-        "travel": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "groceries": { "multiplier": 1.25, "pointValue": 0.02, "effectiveCashback": 0.025 },
-        "gas": { "multiplier": 1.25, "pointValue": 0.02, "effectiveCashback": 0.025 },
-        "dining": { "multiplier": 1.25, "pointValue": 0.02, "effectiveCashback": 0.025 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "travel": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "groceries": {
+          "multiplier": 1.25,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.025
+        },
+        "gas": {
+          "multiplier": 1.25,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.025
+        },
+        "dining": {
+          "multiplier": 1.25,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.025
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "Aventura Points",
       "signupBonus": "Up to 35,000 points",
       "signupSpendRequired": 3000,
       "signupTimeframe": "first 4 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "mobile device insurance", "travel insurance", "lounge access (4 passes)"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "mobile device insurance",
+        "travel insurance",
+        "lounge access (4 passes)"
+      ],
+      "affiliateUrl": "https://www.cibc.com/en/personal-banking/credit-cards/travel-credit-cards/aventura-visa-infinite.html"
     },
     {
       "id": "bmo-cashback-world-elite",
@@ -329,18 +716,38 @@
       "issuer": "BMO",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.05, "effectiveCashback": 0.05 },
-        "transit": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "recurring": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.05,
+          "effectiveCashback": 0.05
+        },
+        "transit": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "Up to 5% cashback for 3 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["first year annual fee waived", "mobile device insurance", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "mobile device insurance",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/cash-back-credit-cards/bmo-cashback-world-elite-mastercard/"
     },
     {
       "id": "bmo-ascend-world-elite",
@@ -348,21 +755,53 @@
       "issuer": "BMO",
       "annualFee": 150,
       "categories": {
-        "travel": { "multiplier": 5, "pointValue": 0.02, "effectiveCashback": 0.10 },
-        "groceries": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "dining": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "gas": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "transit": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "drugstore": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "travel": {
+          "multiplier": 5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.1
+        },
+        "groceries": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "dining": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "gas": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "transit": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "drugstore": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "BMO Rewards Points",
       "signupBonus": "Up to 115,000 points",
       "signupSpendRequired": 6000,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["lounge access (6 passes)", "$200 annual travel credit", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "lounge access (6 passes)",
+        "$200 annual travel credit",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/travel-credit-cards/bmo-ascend-world-elite-mastercard/"
     },
     {
       "id": "hsbc-world-elite",
@@ -370,18 +809,38 @@
       "issuer": "HSBC Canada",
       "annualFee": 149,
       "categories": {
-        "travel": { "multiplier": 6, "pointValue": 0.01, "effectiveCashback": 0.06 },
-        "groceries": { "multiplier": 1.5, "pointValue": 0.01, "effectiveCashback": 0.015 },
-        "dining": { "multiplier": 1.5, "pointValue": 0.01, "effectiveCashback": 0.015 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "travel": {
+          "multiplier": 6,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.06
+        },
+        "groceries": {
+          "multiplier": 1.5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.015
+        },
+        "dining": {
+          "multiplier": 1.5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.015
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "HSBC Rewards Points",
       "signupBonus": "Up to 100 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["travel insurance", "mobile device insurance", "no foreign transaction fee"],
-      "affiliateUrl": ""
+      "features": [
+        "travel insurance",
+        "mobile device insurance",
+        "no foreign transaction fee"
+      ],
+      "affiliateUrl": "https://www.hsbc.ca/credit-cards/world-elite-mastercard/"
     },
     {
       "id": "mbna-smart-cash",
@@ -389,17 +848,32 @@
       "issuer": "MBNA",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "gas": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "5% cashback for 6 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 6 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "simple cashback structure"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "simple cashback structure"
+      ],
+      "affiliateUrl": "https://www.mbna.ca/en/credit-cards/smart-cash-platinum-plus-mastercard.html"
     },
     {
       "id": "neo-world",
@@ -407,18 +881,38 @@
       "issuer": "Neo Financial",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "recurring": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "$25 cashback",
       "signupSpendRequired": 0,
       "signupTimeframe": "on approval",
       "network": "Mastercard",
-      "features": ["no annual fee", "instant redemption", "10,000+ partner network"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "instant redemption",
+        "10,000+ partner network"
+      ],
+      "affiliateUrl": "https://www.neo.ca/credit-card"
     },
     {
       "id": "amex-gold",
@@ -426,20 +920,48 @@
       "issuer": "American Express",
       "annualFee": 150,
       "categories": {
-        "groceries": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "gas": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "travel": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "dining": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "drugstore": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "groceries": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "gas": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "travel": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "dining": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "drugstore": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "MR points",
       "signupBonus": "Up to 25,000 MR points",
       "signupSpendRequired": 1500,
       "signupTimeframe": "first 3 months",
       "network": "Amex",
-      "features": ["no foreign transaction fee", "travel insurance", "purchase protection"],
-      "affiliateUrl": ""
+      "features": [
+        "no foreign transaction fee",
+        "travel insurance",
+        "purchase protection"
+      ],
+      "affiliateUrl": "https://www.americanexpress.com/en-ca/credit-cards/gold-rewards-card/"
     },
     {
       "id": "amex-aeroplan-reserve",
@@ -447,19 +969,44 @@
       "issuer": "American Express",
       "annualFee": 599,
       "categories": {
-        "groceries": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "dining": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "travel": { "multiplier": 5, "pointValue": 0.02, "effectiveCashback": 0.10 },
-        "gas": { "multiplier": 2, "pointValue": 0.02, "effectiveCashback": 0.04 },
-        "general": { "multiplier": 1.25, "pointValue": 0.02, "effectiveCashback": 0.025 }
+        "groceries": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "dining": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "travel": {
+          "multiplier": 5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.1
+        },
+        "gas": {
+          "multiplier": 2,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.04
+        },
+        "general": {
+          "multiplier": 1.25,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.025
+        }
       },
       "rewardsType": "Aeroplan Points",
       "signupBonus": "Up to 85,000 points",
       "signupSpendRequired": 6000,
       "signupTimeframe": "first 3 months",
       "network": "Amex",
-      "features": ["Buddy Pass", "$200 annual travel credit", "unlimited lounge access", "priority boarding"],
-      "affiliateUrl": ""
+      "features": [
+        "Buddy Pass",
+        "$200 annual travel credit",
+        "unlimited lounge access",
+        "priority boarding"
+      ],
+      "affiliateUrl": "https://www.americanexpress.com/en-ca/credit-cards/aeroplan/reserve/"
     },
     {
       "id": "scotiabank-passport-infinite",
@@ -467,21 +1014,53 @@
       "issuer": "Scotiabank",
       "annualFee": 139,
       "categories": {
-        "groceries": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "dining": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "entertainment": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "recurring": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "travel": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "dining": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "entertainment": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "recurring": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "travel": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Scene+ Points",
       "signupBonus": "Up to 40,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "no foreign transaction fee", "lounge access (6 passes)"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "no foreign transaction fee",
+        "lounge access (6 passes)"
+      ],
+      "affiliateUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa-cards/scotiabank-passport-visa-infinite-card.html"
     },
     {
       "id": "td-first-class-infinite",
@@ -489,19 +1068,43 @@
       "issuer": "TD",
       "annualFee": 139,
       "categories": {
-        "travel": { "multiplier": 3, "pointValue": 0.02, "effectiveCashback": 0.06 },
-        "groceries": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "dining": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "travel": {
+          "multiplier": 3,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.06
+        },
+        "groceries": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "dining": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "TD Rewards Points",
       "signupBonus": "Up to 165,000 points",
       "signupSpendRequired": 5000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "lounge access (4 passes)", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "lounge access (4 passes)",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel/td-first-class-travel-visa-infinite/"
     },
     {
       "id": "rbc-ion",
@@ -509,18 +1112,37 @@
       "issuer": "RBC",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "transit": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "transit": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "RBC Avion Points",
       "signupBonus": "Up to 8,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["no annual fee", "instant redemption"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "instant redemption"
+      ],
+      "affiliateUrl": "https://www.rbcroyalbank.com/en-ca/credit-cards/ion/"
     },
     {
       "id": "cibc-costco",
@@ -528,18 +1150,38 @@
       "issuer": "CIBC",
       "annualFee": 0,
       "categories": {
-        "gas": { "multiplier": 1, "pointValue": 0.03, "effectiveCashback": 0.03 },
-        "travel": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "dining": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.03,
+          "effectiveCashback": 0.03
+        },
+        "travel": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "dining": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "None",
       "signupSpendRequired": 0,
       "signupTimeframe": "N/A",
       "network": "Mastercard",
-      "features": ["no annual fee", "Costco exclusive", "annual cashback certificate"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "Costco exclusive",
+        "annual cashback certificate"
+      ],
+      "affiliateUrl": "https://www.cibc.com/en/personal-banking/credit-cards/no-annual-fee-credit-cards/costco-mastercard.html"
     },
     {
       "id": "pc-financial-world-elite",
@@ -547,18 +1189,38 @@
       "issuer": "PC Financial",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 30, "pointValue": 0.001, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 20, "pointValue": 0.001, "effectiveCashback": 0.02 },
-        "drugstore": { "multiplier": 20, "pointValue": 0.001, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 10, "pointValue": 0.001, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 30,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 20,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.02
+        },
+        "drugstore": {
+          "multiplier": 20,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 10,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "PC Optimum Points",
       "signupBonus": "Up to 50,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "redeem at Loblaws/Shoppers", "bonus offers"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "redeem at Loblaws/Shoppers",
+        "bonus offers"
+      ],
+      "affiliateUrl": "https://www.pcfinancial.ca/en/credit-cards/world-elite/"
     },
     {
       "id": "pc-financial-world",
@@ -566,18 +1228,37 @@
       "issuer": "PC Financial",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 20, "pointValue": 0.001, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 15, "pointValue": 0.001, "effectiveCashback": 0.015 },
-        "drugstore": { "multiplier": 15, "pointValue": 0.001, "effectiveCashback": 0.015 },
-        "general": { "multiplier": 10, "pointValue": 0.001, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 20,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 15,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.015
+        },
+        "drugstore": {
+          "multiplier": 15,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.015
+        },
+        "general": {
+          "multiplier": 10,
+          "pointValue": 0.001,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "PC Optimum Points",
       "signupBonus": "Up to 30,000 points",
       "signupSpendRequired": 500,
       "signupTimeframe": "first 2 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "redeem at Loblaws/Shoppers"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "redeem at Loblaws/Shoppers"
+      ],
+      "affiliateUrl": "https://www.pcfinancial.ca/en/credit-cards/world/"
     },
     {
       "id": "triangle-world-elite",
@@ -585,18 +1266,38 @@
       "issuer": "Canadian Tire",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "gas": { "multiplier": 10, "pointValue": 0.004, "effectiveCashback": 0.04 },
-        "recurring": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "gas": {
+          "multiplier": 10,
+          "pointValue": 0.004,
+          "effectiveCashback": 0.04
+        },
+        "recurring": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Canadian Tire Money",
       "signupBonus": "Up to 50,000 CT Money",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "roadside assistance", "bonus at Canadian Tire stores"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "roadside assistance",
+        "bonus at Canadian Tire stores"
+      ],
+      "affiliateUrl": "https://www.trianglerewards.ca/en/products/triangle-world-elite-mastercard.html"
     },
     {
       "id": "triangle-rewards",
@@ -604,17 +1305,32 @@
       "issuer": "Canadian Tire",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 5, "pointValue": 0.004, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 5,
+          "pointValue": 0.004,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Canadian Tire Money",
       "signupBonus": "Up to 15,000 CT Money",
       "signupSpendRequired": 500,
       "signupTimeframe": "first 2 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "redeem at Canadian Tire/Sport Chek/Mark's"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "redeem at Canadian Tire/Sport Chek/Mark's"
+      ],
+      "affiliateUrl": "https://www.trianglerewards.ca/en/products/triangle-mastercard.html"
     },
     {
       "id": "td-green-visa",
@@ -622,15 +1338,22 @@
       "issuer": "TD",
       "annualFee": 0,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "None",
       "signupSpendRequired": 0,
       "signupTimeframe": "N/A",
       "network": "Visa",
-      "features": ["no annual fee", "basic cashback"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "basic cashback"
+      ],
+      "affiliateUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/"
     },
     {
       "id": "bmo-eclipse-infinite",
@@ -638,20 +1361,48 @@
       "issuer": "BMO",
       "annualFee": 120,
       "categories": {
-        "groceries": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "gas": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "dining": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "travel": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "transit": { "multiplier": 5, "pointValue": 0.01, "effectiveCashback": 0.05 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "gas": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "dining": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "travel": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "transit": {
+          "multiplier": 5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.05
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "BMO Rewards Points",
       "signupBonus": "Up to 50,000 points",
       "signupSpendRequired": 3000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "mobile device insurance", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "mobile device insurance",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/points-credit-cards/bmo-eclipse-visa-infinite/"
     },
     {
       "id": "scotiabank-scene-plus",
@@ -659,19 +1410,42 @@
       "issuer": "Scotiabank",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "dining": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "entertainment": { "multiplier": 3, "pointValue": 0.01, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "dining": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "entertainment": {
+          "multiplier": 3,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Scene+ Points",
       "signupBonus": "Up to 30,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["no annual fee", "redeem at Cineplex/Sobeys/Recipe Unlimited"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "redeem at Cineplex/Sobeys/Recipe Unlimited"
+      ],
+      "affiliateUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa-cards/scotiabank-scene-plus-visa-card.html"
     },
     {
       "id": "rbc-british-airways",
@@ -679,16 +1453,28 @@
       "issuer": "RBC",
       "annualFee": 165,
       "categories": {
-        "travel": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "travel": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "Avios Points",
       "signupBonus": "Up to 30,000 Avios",
       "signupSpendRequired": 3000,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "companion voucher annually", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "companion voucher annually",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.rbcroyalbank.com/en-ca/credit-cards/british-airways-visa-infinite/"
     },
     {
       "id": "rbc-westjet-world-elite",
@@ -696,19 +1482,43 @@
       "issuer": "RBC",
       "annualFee": 119,
       "categories": {
-        "travel": { "multiplier": 2, "pointValue": 0.01, "effectiveCashback": 0.02 },
-        "groceries": { "multiplier": 1.5, "pointValue": 0.01, "effectiveCashback": 0.015 },
-        "gas": { "multiplier": 1.5, "pointValue": 0.01, "effectiveCashback": 0.015 },
-        "drugstore": { "multiplier": 1.5, "pointValue": 0.01, "effectiveCashback": 0.015 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "travel": {
+          "multiplier": 2,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.02
+        },
+        "groceries": {
+          "multiplier": 1.5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.015
+        },
+        "gas": {
+          "multiplier": 1.5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.015
+        },
+        "drugstore": {
+          "multiplier": 1.5,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.015
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "WestJet Dollars",
       "signupBonus": "Up to $500 WestJet Dollars",
       "signupSpendRequired": 5000,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["first checked bag free", "$50 annual companion voucher", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first checked bag free",
+        "$50 annual companion voucher",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.rbcroyalbank.com/en-ca/credit-cards/westjet-world-elite-mastercard/"
     },
     {
       "id": "td-cash-back-platinum",
@@ -716,18 +1526,37 @@
       "issuer": "TD",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "gas": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "recurring": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 },
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "recurring": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "None",
       "signupSpendRequired": 0,
       "signupTimeframe": "N/A",
       "network": "Visa",
-      "features": ["no annual fee", "mobile device insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "mobile device insurance"
+      ],
+      "affiliateUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/"
     },
     {
       "id": "cibc-aeroplan-infinite",
@@ -735,18 +1564,38 @@
       "issuer": "CIBC",
       "annualFee": 139,
       "categories": {
-        "travel": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "groceries": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "gas": { "multiplier": 1.5, "pointValue": 0.02, "effectiveCashback": 0.03 },
-        "general": { "multiplier": 1, "pointValue": 0.02, "effectiveCashback": 0.02 }
+        "travel": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "groceries": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "gas": {
+          "multiplier": 1.5,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.03
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.02,
+          "effectiveCashback": 0.02
+        }
       },
       "rewardsType": "Aeroplan Points",
       "signupBonus": "Up to 50,000 points",
       "signupSpendRequired": 1500,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["first year annual fee waived", "free first checked bag", "travel insurance"],
-      "affiliateUrl": ""
+      "features": [
+        "first year annual fee waived",
+        "free first checked bag",
+        "travel insurance"
+      ],
+      "affiliateUrl": "https://www.cibc.com/en/personal-banking/credit-cards/travel-credit-cards/aeroplan-visa-infinite.html"
     },
     {
       "id": "bmo-rewards-mastercard",
@@ -754,17 +1603,32 @@
       "issuer": "BMO",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "gas": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "BMO Rewards Points",
       "signupBonus": "Up to 20,000 points",
       "signupSpendRequired": 1500,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "flexible redemption"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "flexible redemption"
+      ],
+      "affiliateUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/no-fee-credit-cards/bmo-rewards-mastercard/"
     },
     {
       "id": "scotiabank-value-visa",
@@ -772,15 +1636,22 @@
       "issuer": "Scotiabank",
       "annualFee": 0,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Scene+ Points",
       "signupBonus": "5,000 points",
       "signupSpendRequired": 0,
       "signupTimeframe": "on approval",
       "network": "Visa",
-      "features": ["no annual fee", "basic rewards"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "basic rewards"
+      ],
+      "affiliateUrl": "https://www.scotiabank.com/ca/en/personal/credit-cards.html"
     },
     {
       "id": "amex-simplycash",
@@ -788,17 +1659,32 @@
       "issuer": "American Express",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.0125, "effectiveCashback": 0.0125 },
-        "gas": { "multiplier": 1, "pointValue": 0.0125, "effectiveCashback": 0.0125 },
-        "general": { "multiplier": 1, "pointValue": 0.0125, "effectiveCashback": 0.0125 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.0125,
+          "effectiveCashback": 0.0125
+        },
+        "gas": {
+          "multiplier": 1,
+          "pointValue": 0.0125,
+          "effectiveCashback": 0.0125
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.0125,
+          "effectiveCashback": 0.0125
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "5% cashback for 6 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 6 months",
       "network": "Amex",
-      "features": ["no annual fee", "simple cashback structure"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "simple cashback structure"
+      ],
+      "affiliateUrl": "https://www.americanexpress.com/en-ca/credit-cards/simplycash-card/"
     },
     {
       "id": "rbc-vantage-rewards",
@@ -806,15 +1692,22 @@
       "issuer": "RBC",
       "annualFee": 0,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "RBC Avion Points",
       "signupBonus": "5,000 points",
       "signupSpendRequired": 500,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["no annual fee", "flexible redemption"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "flexible redemption"
+      ],
+      "affiliateUrl": "https://www.rbc.com/creditcards/"
     },
     {
       "id": "cibc-select-visa",
@@ -822,15 +1715,22 @@
       "issuer": "CIBC",
       "annualFee": 0,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Aventura Points",
       "signupBonus": "5,000 points",
       "signupSpendRequired": 500,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["no annual fee", "basic rewards"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "basic rewards"
+      ],
+      "affiliateUrl": "https://www.cibc.com/en/personal-banking/credit-cards.html"
     },
     {
       "id": "national-bank-platinum",
@@ -838,17 +1738,33 @@
       "issuer": "National Bank",
       "annualFee": 0,
       "categories": {
-        "groceries": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "dining": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 },
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "groceries": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "dining": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        },
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "NBC Rewards Points",
       "signupBonus": "Up to 10,000 points",
       "signupSpendRequired": 1000,
       "signupTimeframe": "first 3 months",
       "network": "Mastercard",
-      "features": ["no annual fee", "travel insurance", "extended warranty"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "travel insurance",
+        "extended warranty"
+      ],
+      "affiliateUrl": "https://www.nbc.ca/en/personal/credit-cards/platinum-mastercard.html"
     },
     {
       "id": "bmo-preferred-rate",
@@ -856,15 +1772,22 @@
       "issuer": "BMO",
       "annualFee": 20,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "None",
       "signupSpendRequired": 0,
       "signupTimeframe": "N/A",
       "network": "Mastercard",
-      "features": ["low interest rate", "basic rewards"],
-      "affiliateUrl": ""
+      "features": [
+        "low interest rate",
+        "basic rewards"
+      ],
+      "affiliateUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/low-rate-credit-cards/bmo-preferred-rate-mastercard/"
     },
     {
       "id": "td-rewards-visa",
@@ -872,15 +1795,22 @@
       "issuer": "TD",
       "annualFee": 0,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.005, "effectiveCashback": 0.005 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.005,
+          "effectiveCashback": 0.005
+        }
       },
       "rewardsType": "TD Rewards Points",
       "signupBonus": "5,000 points",
       "signupSpendRequired": 500,
       "signupTimeframe": "first 3 months",
       "network": "Visa",
-      "features": ["no annual fee", "flexible redemption"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "flexible redemption"
+      ],
+      "affiliateUrl": "https://www.td.com/ca/en/personal-banking/products/credit-cards/"
     },
     {
       "id": "desjardins-classic-cash-back",
@@ -888,15 +1818,22 @@
       "issuer": "Desjardins",
       "annualFee": 0,
       "categories": {
-        "general": { "multiplier": 1, "pointValue": 0.01, "effectiveCashback": 0.01 }
+        "general": {
+          "multiplier": 1,
+          "pointValue": 0.01,
+          "effectiveCashback": 0.01
+        }
       },
       "rewardsType": "Cashback",
       "signupBonus": "1% cashback for 6 months",
       "signupSpendRequired": 0,
       "signupTimeframe": "first 6 months",
       "network": "Visa",
-      "features": ["no annual fee", "simple cashback"],
-      "affiliateUrl": ""
+      "features": [
+        "no annual fee",
+        "simple cashback"
+      ],
+      "affiliateUrl": "https://www.desjardins.com/en/personal/accounts-services/credit-cards/"
     }
   ]
 }
